@@ -15,7 +15,7 @@ To manage complexity, I transitioned to **Docker Compose**. This allowed me to d
 - **Process:** Wrote YAML configurations to handle service dependencies, networking, and environment variables automatically.
 
 ### Phase 3: Private Registry & Artifact Management
-Scaling beyond local development, I implemented a CI/CD-ready workflow using **Amazon ECR**.
+Scaling beyond local development, I implemented a production ready workflow using **Amazon ECR**.
 - **Tools:** AWS CLI, Amazon ECR
 - **Process:** Provisioned private ECR repositories and pushed optimized Docker images to the cloud for secure sharing.
 
